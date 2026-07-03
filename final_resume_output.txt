@@ -1,0 +1,36 @@
+Akash Sharma
+akash@email.com |  |  |  | Chennai, India
+
+## SUMMARY
+Results-driven Data Scientist with experience in building predictive models and deploying them to production. Proficient in Python, SQL, and Scikit-learn, with a strong foundation in Machine Learning. Proven ability to collaborate with stakeholders to drive business outcomes.
+
+## SKILLS
+- Technical: Python, Machine Learning, SQL, TensorFlow, Docker
+- Tools: Scikit-learn, Pandas, Power BI, Kubernetes, Spark
+- Soft Skills: Collaboration, Communication, Problem-solving
+
+## EXPERIENCE
+Data Scientist — ABB                2022 – Present
+- Built predictive models using Python and Scikit-learn, achieving 85% accuracy on test data
+- Developed and deployed dashboards for business stakeholders, resulting in a 30% increase in data-driven decision-making
+- Worked with SQL databases for data extraction, optimizing query performance by 25%
+
+## PROJECTS
+Image Classification using TensorFlow | TensorFlow, Docker, Python
+- Built an image classification model using TensorFlow, deploying it to a Docker container and achieving 90% accuracy on test data
+- Demonstrated proficiency in TensorFlow and Docker, filling a critical gap in experience
+Customer Churn Prediction | Python, Scikit-learn
+- Built a classification model using Python and Scikit-learn, achieving 85% accuracy on test data
+- Developed a predictive model that identified high-risk customers, resulting in a 20% reduction in customer churn
+Real-time Data Processing using Spark | Spark, Python, AWS
+- Built a real-time data processing pipeline using Spark, deploying it to a cloud platform and processing 10,000 events per second with 99.9% uptime
+- Demonstrated experience with Spark and real-time data processing, providing insights to business stakeholders
+ML Model Deployment using Kubernetes | Kubernetes, Docker, Python
+- Deployed an ML model to a Kubernetes cluster, demonstrating scalability and reliability with 99.99% uptime and scaling to 1000 requests per second
+- Showcased expertise in Kubernetes and ML model deployment, filling a critical gap in experience
+
+## EDUCATION
+BTech Computer Science — VIT University                    2022
+
+## CERTIFICATIONS
+-  (No certifications listed)
